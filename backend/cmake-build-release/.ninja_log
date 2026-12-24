@@ -1,0 +1,27 @@
+# ninja log v7
+20	904	8192831356627502	CMakeFiles/budget_optimizer_core.dir/src/algorithms/prng.cpp.obj	dea31d7965b3407c
+51	1694	8192831356947109	CMakeFiles/budget_optimizer_core.dir/src/algorithms/monte_carlo.cpp.obj	dfd0d013646adac7
+44	2600	8192831356877133	CMakeFiles/budget_optimizer_core.dir/src/algorithms/binary_search.cpp.obj	8b12bd00fc0356e1
+83	2993	8192831357267102	CMakeFiles/budget_optimizer.dir/main.cpp.obj	592e66e306d06f30
+26	1355	8192831588350655	CMakeFiles/budget_optimizer_tests.dir/tests/test_algorithms.cpp.obj	c26a5d109fe8cafd
+38	3087	8192831356807597	CMakeFiles/budget_optimizer_core.dir/src/algorithms/greedy_allocator.cpp.obj	8c3ed6d31b84f868
+26	3175	8192831356687084	CMakeFiles/budget_optimizer_core.dir/src/algorithms/sorting.cpp.obj	f8bcd7749130623e
+58	3340	8192831357007089	CMakeFiles/budget_optimizer_core.dir/src/algorithms/mst.cpp.obj	3fd4ca7f77980a5f
+74	3839	8192831357177105	CMakeFiles/budget_optimizer_core.dir/src/engine/optimizer_engine.cpp.obj	c6689dafc3f5a563
+32	4925	8192831356747087	CMakeFiles/budget_optimizer_core.dir/src/algorithms/dp_knapsack.cpp.obj	b194c2671c1a42c5
+20	2418	8192831588290678	CMakeFiles/budget_optimizer_core.dir/src/engine/json_codec.cpp.obj	94a41b4e0567a9c1
+2418	2540	8192831612272901	libbudget_optimizer_core.a	7492e4db36120de6
+19	374	8192831987746106	budget_optimizer.exe	65d7dd7ab4408396
+27	379	8192831987836154	budget_optimizer_tests.exe	7fd28780711722f7
+3	177	8192832386482538	build.ninja	deac138456bbb0eb
+3	177	8192832386422536	C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/backend/cmake-build-release/cmake_install.cmake	deac138456bbb0eb
+3	177	8192832386432551	C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/backend/cmake-build-release/CTestTestfile.cmake	deac138456bbb0eb
+7	187	8192832386482538	build.ninja	deac138456bbb0eb
+7	187	8192832386482538	C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/backend/cmake-build-release/cmake_install.cmake	deac138456bbb0eb
+7	187	8192832386482538	C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/backend/cmake-build-release/CTestTestfile.cmake	deac138456bbb0eb
+17	419	8192832386992093	budget_optimizer.exe	ce6e7eae5c35339f
+26	436	8192832387072106	budget_optimizer_tests.exe	54eaaac664e954b5
+13	2260	8192832520446894	CMakeFiles/budget_optimizer_core.dir/src/engine/json_codec.cpp.obj	94a41b4e0567a9c1
+2260	2353	8192832542924682	libbudget_optimizer_core.a	7492e4db36120de6
+2353	2782	8192832543850304	budget_optimizer.exe	ce6e7eae5c35339f
+2363	2786	8192832543945474	budget_optimizer_tests.exe	54eaaac664e954b5

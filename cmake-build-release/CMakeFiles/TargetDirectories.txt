@@ -1,0 +1,9 @@
+C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/cmake-build-release/CMakeFiles/test.dir
+C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/cmake-build-release/CMakeFiles/edit_cache.dir
+C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/cmake-build-release/CMakeFiles/rebuild_cache.dir
+C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/cmake-build-release/backend/CMakeFiles/budget_optimizer_core.dir
+C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/cmake-build-release/backend/CMakeFiles/budget_optimizer.dir
+C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/cmake-build-release/backend/CMakeFiles/budget_optimizer_tests.dir
+C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/cmake-build-release/backend/CMakeFiles/test.dir
+C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/cmake-build-release/backend/CMakeFiles/edit_cache.dir
+C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/cmake-build-release/backend/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,26 @@
+Start testing: Dec 18 16:52 Egypt Standard Time
+----------------------------------------------------------
+1/1 Testing: BudgetOptimizerUnitTests
+1/1 Test: BudgetOptimizerUnitTests
+Command: "C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/cmake-build-release/backend/budget_optimizer_tests.exe"
+Directory: C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/cmake-build-release/backend
+"BudgetOptimizerUnitTests" start time: Dec 18 16:52 Egypt Standard Time
+Output:
+----------------------------------------------------------
+[PASS] testSortingAlgorithms
+[PASS] testZeroOneDPvsGreedyFailure
+[PASS] testBoundedAndConstrainedDP
+[PASS] testBinarySearchAndMonteCarlo
+[PASS] testMSTKruskalAndPrim
+[PASS] testJsonRoundTrip
+
+ALL CSE 221 BACKEND UNIT TESTS PASSED!
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BudgetOptimizerUnitTests" end time: Dec 18 16:52 Egypt Standard Time
+"BudgetOptimizerUnitTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 18 16:52 Egypt Standard Time

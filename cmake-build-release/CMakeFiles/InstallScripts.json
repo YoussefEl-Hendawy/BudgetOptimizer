@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/cmake-build-release/cmake_install.cmake",
+		"C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/cmake-build-release/backend/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

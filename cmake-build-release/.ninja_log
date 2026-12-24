@@ -1,0 +1,17 @@
+# ninja log v7
+22	1030	8193030351909928	backend/CMakeFiles/budget_optimizer_core.dir/src/algorithms/prng.cpp.obj	dd338b6d31f4c944
+57	1902	8193030352259521	backend/CMakeFiles/budget_optimizer_core.dir/src/algorithms/monte_carlo.cpp.obj	d79f67836b954f37
+50	2695	8193030352189508	backend/CMakeFiles/budget_optimizer_core.dir/src/algorithms/binary_search.cpp.obj	57cd81471a510f7c
+42	3249	8193030352119505	backend/CMakeFiles/budget_optimizer_core.dir/src/algorithms/greedy_allocator.cpp.obj	ac9cac46c439013c
+90	3253	8193030352594766	backend/CMakeFiles/budget_optimizer.dir/main.cpp.obj	49c241490dcae9e0
+103	3447	8193030352724845	backend/CMakeFiles/budget_optimizer_tests.dir/tests/test_algorithms.cpp.obj	d631c9cf68ecb0d6
+29	3483	8193030351979506	backend/CMakeFiles/budget_optimizer_core.dir/src/algorithms/sorting.cpp.obj	79f0e22301344f12
+64	3662	8193030352339512	backend/CMakeFiles/budget_optimizer_core.dir/src/algorithms/mst.cpp.obj	165bb80db7f49c39
+81	4148	8193030352509682	backend/CMakeFiles/budget_optimizer_core.dir/src/engine/optimizer_engine.cpp.obj	73b027af09feab37
+73	4958	8193030352419514	backend/CMakeFiles/budget_optimizer_core.dir/src/engine/json_codec.cpp.obj	424c4b48e453cc08
+35	5508	8193030352049496	backend/CMakeFiles/budget_optimizer_core.dir/src/algorithms/dp_knapsack.cpp.obj	669df1f1b57ced5c
+5509	5629	8193030406784484	backend/libbudget_optimizer_core.a	c147ac0989958bd8
+5638	6130	8193030408074015	backend/budget_optimizer_tests.exe	bd88dc05baafffaf
+5629	6130	8193030407983897	backend/budget_optimizer.exe	b17bad469c06e9a0
+11	146870	8193030927315202	CMakeFiles/Build_Standalone_EXE	31f625f25d3a5394
+11	146870	8193030927315202	C:/Users/Ahmed Hesham/Desktop/BudgetOptimizer/cmake-build-release/CMakeFiles/Build_Standalone_EXE	31f625f25d3a5394
